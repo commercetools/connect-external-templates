@@ -1,4 +1,3 @@
 deployAs:
   - name: service
     applicationType: service
-    endpoint: /service
