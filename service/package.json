@@ -1,0 +1,17 @@
+{
+  "name": "service-typescript",
+  "description": "",
+  "version": "1.0.0",
+  "main": "index.mjs",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.mjs",
+    "gcp-build": "echo hello",
+    "build": "echo hello",
+    "test": "echo hello"
+  },
+  "author": "Harm Meijer",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}
